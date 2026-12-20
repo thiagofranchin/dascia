@@ -2,6 +2,8 @@
 
 Projetos de estudo. Cada pasta é um projeto independente.
 
+📦 **Repositório:** [github.com/thiagofranchin/dascia](https://github.com/thiagofranchin/dascia)
+
 | Pasta | O que tem |
 |---|---|
 | [`capitacao-lead/`](capitacao-lead/) | Formulário de contato que salva leads no Supabase, publicado na Cloudflare e com foco em segurança. |
