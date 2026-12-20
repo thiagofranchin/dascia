@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#0b1120">
+  <title>Formulário de contato</title>
+  <link rel="stylesheet" href="/styles.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <form novalidate>
+    <label>
+      Nome
+      <input type="text" name="nome" autocomplete="name" maxlength="100" required>
+      <span class="erro">Use apenas letras, espaços, apóstrofo, hífen ou ponto</span>
+    </label>
+
+    <label>
+      Email
+      <input type="email" name="email" autocomplete="email" required>
+      <span class="erro">Informe um email válido, como nome@exemplo.com</span>
+    </label>
+
+    <label>
+      Telefone
+      <input type="tel" name="telefone" autocomplete="tel" inputmode="numeric" placeholder="(11) 91234-5678" required>
+      <span class="erro">Informe o DDD e o número completo</span>
+    </label>
+
+    <div class="isca" aria-hidden="true">
+      <label>
+        Site
+        <input type="text" name="website" tabindex="-1" autocomplete="off">
+      </label>
+    </div>
+
+    <button type="submit">Enviar</button>
+    <p class="status" role="status" aria-live="polite"></p>
+
+    <p class="privacidade">
+      Ao enviar, você concorda que usemos seus dados apenas para entrar em contato com você.
+      Eles não serão vendidos nem repassados a terceiros, e você pode pedir a exclusão a qualquer momento.
+    </p>
+  </form>
+</body>
+</html>

@@ -1,0 +1,41 @@
+# --- Segredos e variáveis de ambiente (vale para todos os subprojetos) ---
+.env
+.env.*
+!.env.example
+.dev.vars*
+*.pem
+*.key
+*.p12
+*.pfx
+credentials*.json
+service-account*.json
+secrets.*
+.supabase/
+supabase/.temp/
+
+# --- Configurações locais do Claude Code ---
+.claude/settings.local.json
+
+# --- Node / Cloudflare Wrangler ---
+node_modules/
+.wrangler/
+
+# --- Python ---
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+.venv/
+venv/
+
+# --- Jupyter ---
+.ipynb_checkpoints/
+
+# --- Sistema operacional / editores ---
+.DS_Store
+Thumbs.db
+*:Zone.Identifier
+.vscode/
+.idea/

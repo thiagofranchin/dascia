@@ -1,0 +1,14 @@
+# Cabeçalhos de segurança aplicados pela Cloudflare a todas as páginas do site.
+#
+# Content-Security-Policy: o navegador só executa scripts e estilos deste próprio site
+# e só envia dados para a edge function de leads. Um script injetado não roda e não
+# consegue mandar os dados do formulário para outro servidor.
+# Ao adicionar um serviço externo (analytics, fontes, pixel), inclua o domínio aqui.
+/*
+  Content-Security-Policy: default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src https://dnuuyjrhksikriasgrls.supabase.co/functions/v1/submit-lead; form-action 'self'; base-uri 'none'; frame-ancestors 'none'; object-src 'none'; upgrade-insecure-requests
+  X-Frame-Options: DENY
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=(), usb=()
+  Strict-Transport-Security: max-age=31536000; includeSubDomains
+  Cross-Origin-Opener-Policy: same-origin

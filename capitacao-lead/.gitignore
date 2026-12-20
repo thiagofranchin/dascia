@@ -1,0 +1,13 @@
+# Dependências
+node_modules/
+
+# Wrangler (cache e estado local)
+.wrangler/
+
+# Segredos e variáveis de ambiente
+.env*
+.dev.vars*
+
+# Sistema operacional
+.DS_Store
+Thumbs.db

@@ -1,0 +1,6 @@
+{
+  "name": "capitacao-lead",
+  "compatibility_date": "2026-12-01",
+  // Só a pasta public/ é publicada; o resto do repositório fica de fora
+  "assets": { "directory": "./public" }
+}
