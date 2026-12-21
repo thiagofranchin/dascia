@@ -1,0 +1,23 @@
+{
+  "modelo": "openai/gpt-oss-120b",
+  "temperatura": 0,
+  "executado_em": "2026-12-21T14:02:59-03:00",
+  "parte1": {
+    "mensagem_teste": "Isso não está funcionando como eu esperava",
+    "zero_shot": {
+      "prompt": "Classifique a intenção da mensagem do cliente em uma destas categorias: suporte, técnica ou comercial.\n\nMensagem: \"Isso não está funcionando como eu esperava\"\nCategoria:",
+      "saida": "Técnica"
+    },
+    "three_shot": {
+      "prompt": "Classifique a intenção da mensagem do cliente em uma destas categorias: suporte, técnica ou comercial.\n\nExemplos:\n\nMensagem: \"Esqueci minha senha e não consigo entrar na conta\"\nCategoria: suporte\n\nMensagem: \"A API retorna erro 500 quando envio um JSON maior que 1 MB\"\nCategoria: técnica\n\nMensagem: \"Vocês têm desconto no plano anual para 50 usuários?\"\nCategoria: comercial\n\nMensagem: \"Isso não está funcionando como eu esperava\"\nCategoria:",
+      "saida": "Categoria: técnica"
+    }
+  },
+  "parte2": {
+    "entrada": "Olá, aqui é a Mariana Souza. Assinei o plano Pro na semana passada, mas a cobrança veio duplicada no cartão: duas vezes R$ 89,90 no dia 12. Já tentei falar pelo chat do site e ninguém respondeu. Quero o estorno da cobrança extra o quanto antes. Obrigada.",
+    "prompt1": "Extraia do e-mail abaixo as informações no formato exato a seguir, sem nenhum texto antes ou depois:\nNOME: <nome do cliente>\nPROBLEMA: <o problema, em uma frase>\nPEDIDO: <o que o cliente pede, em uma frase>\n\nE-mail:\n\"\"\"\nOlá, aqui é a Mariana Souza. Assinei o plano Pro na semana passada, mas a cobrança veio duplicada no cartão: duas vezes R$ 89,90 no dia 12. Já tentei falar pelo chat do site e ninguém respondeu. Quero o estorno da cobrança extra o quanto antes. Obrigada.\n\"\"\"",
+    "saida1": "NOME: Mariana Souza\nPROBLEMA: cobrança duplicada no cartão\nPEDIDO: estorno da cobrança extra",
+    "prompt2": "Você é atendente de uma empresa de software. Com base nos dados abaixo, escreva a resposta ao cliente em português: cordial, em no máximo 5 frases, chamando o cliente pelo nome, reconhecendo o problema e dizendo o próximo passo para atender o pedido. Não invente prazos nem valores que não estejam nos dados.\n\nDados:\nNOME: Mariana Souza\nPROBLEMA: cobrança duplicada no cartão\nPEDIDO: estorno da cobrança extra",
+    "saida2": "Olá, Mariana Souza. Identificamos a cobrança duplicada em seu cartão e entendemos a necessidade do estorno da cobrança extra. Vamos iniciar o processo de devolução imediatamente. Para concluir, pedimos que confirme os últimos quatro dígitos do cartão e o número da transação. Assim que recebermos essas informações, daremos continuidade ao seu pedido."
+  }
+}

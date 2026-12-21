@@ -1,0 +1,9 @@
+[project]
+name = "kshot-e-chained"
+version = "0.1.0"
+description = "K-shot (zero-shot x 3-shot) e chained prompts com saídas reais de LLM (Groq)"
+requires-python = ">=3.12"
+dependencies = [
+    "openai>=3.74.1",
+    "python-dotenv>=1.2.4",
+]
